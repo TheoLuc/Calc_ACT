@@ -18,3 +18,9 @@ View your app in AI Studio: https://ai.studio/apps/drive/1lGSjCCgv9FNqzPo11BEh61
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## The site appear with this
+<img width="650" height="946" alt="PrintScreen_20251221_183711" src="https://github.com/user-attachments/assets/05fec042-1546-4e36-a97b-16d07419e9c5" />
+
+
+## The language is brazilian portuguese only.
